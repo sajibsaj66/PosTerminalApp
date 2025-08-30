@@ -77,8 +77,7 @@ You can access the figma design [here](https://www.figma.com/file/bBP1Pn46TUZsnd
 
 ## Authors
 
-- Hasan Ali Çalışkan [Github](https://github.com/hasanalic)
-- Çağrı Asan [Github](https://github.com/cagriiasan)
+- Shamsul ALam Sajib [Github](https://github.com/sajibsaj66)
 
 ## License
 
